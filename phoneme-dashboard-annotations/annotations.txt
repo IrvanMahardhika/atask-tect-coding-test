@@ -29,7 +29,7 @@ KPI tiles, panel titles, footnotes, and footer text truncated or too small to re
 
 Articulatory matrix and contrast-map labels colliding with cell fills, arrows, and pair boxes
 
-- Name: Matrix and pair-map labels overlapping cells or connectors
+- Name: Matrix and pair-map labels overlapping cells or connectors, with red boxes running through neighboring cells
 - Location: Panel "1. Consonant IPA Articulatory Matrix (voiced vs voiceless)" (top left); panel "voiced–voiceless phoneme pair map" (top right)
 - Severity: Minor
 - Description: In the place-by-manner matrix, IPA symbols and supporting labels sit inside the green (voiceless) and red (voiced) cells, including paired cells in the stop and fricative rows, so the glyph and the cell fill occupy the same space. Empty place/manner intersections are blank, but occupied cells are tight enough that the symbol, secondary caption, and cell border compete. In several rows a red phoneme box also runs through the neighboring cell instead of staying inside its own intersection (including voiced boxes that bleed across the adjacent empty or paired cell in the nasal/approximant and lower manner rows). In the pair map, green and red phoneme boxes are linked by horizontal arrows; pair labels sit on those arrows (including the yellow connector highlights), so the pair caption overlaps the connector rather than sitting clear of it.
