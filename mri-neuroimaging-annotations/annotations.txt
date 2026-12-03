@@ -1,0 +1,34 @@
+Source file: MRI Neuroimaging Report, Advanced Sequence Quantitative Analysis Charts (DWI/ADC, DSC Perfusion & MR Spectroscopy)
+Page: Page 3 of 4 (July 25, 2024)
+
+================================================================================
+DEFECT ANNOTATIONS
+================================================================================
+
+Caption text overlapping the bottom border of every chart card
+
+- Name: Chart caption overlapping the card bottom border
+- Location: Chart 1 "Diffusion Weighted Imaging – ADC (b = 1000 s/mm²)"; Chart 2 "DSC Perfusion – Cerebral Blood Volume (CBV) by Region"; Chart 3 "DSC Perfusion – Cerebral Blood Flow (CBF) by Region"; Chart 4 "MR Spectroscopy – Metabolic Peak Areas by Voxel"; Chart 5 "Relative Perfusion by Region"; Chart 6 "Spectroscopy Parallel Coordinates Plot"; Chart 7 "CBV vs. CBF by Region"; Chart 8 "Spectroscopy Ratios by Voxel" (Page 3 of 4)
+- Severity: Minor
+- Description: Under every chart, the "Chart N Caption:" block sits on the rounded bottom edge of that chart card. The last line of each caption runs through the card stroke, including Chart 1 ("cellularity/infiltration."), Chart 2 ("mL/100 g)."), Chart 3 ("38 mL/100 g/min."), Chart 4 ("perilesional zone."), Chart 5 ("perilesional perfusion (0.79, 0.69)."), Chart 6 ("peak areas (e.g., 2.80)."), Chart 7 ("quadrant."), and Chart 8 ("perilesional zone (1.69, 1.80)."). The captions remain readable.
+
+NAWM reference box sitting on columns or series in Charts 1, 2, 3, and 5
+
+- Name: NAWM reference box sitting on a column or plot series
+- Location: Chart 1 "Diffusion Weighted Imaging – ADC (b = 1000 s/mm²)"; Chart 2 "DSC Perfusion – Cerebral Blood Volume (CBV) by Region"; Chart 3 "DSC Perfusion – Cerebral Blood Flow (CBF) by Region"; Chart 5 "Relative Perfusion by Region" (Page 3 of 4)
+- Severity: Minor
+- Description: On Chart 1, the boxed label "NAWM reference (0.79)" sits on the red Solid enhancing component column (1.35) and on the dashed NAWM reference line at 0.79. On Chart 2, "NAWM reference (2.40)" sits on the teal Contralesional cortical GM column (4.10) and on the dashed CBV reference line at 2.40. On Chart 3, "NAWM reference (55)" sits on the red Solid enhancing component column (142) and on the dashed CBF reference line at 55. On Chart 5, "NAWM reference (1.00)" sits in the plot on the dashed ratio-1.00 line among the Central lesion / Solid enhancing dumbbells. The boxed labels remain readable.
+
+Data labels overlapping a reference line, each other, and NAWM diamond markers
+
+- Name: Data label overlapping a reference line, another label, or a marker
+- Location: Chart 5 "Relative Perfusion by Region"; Chart 6 "Spectroscopy Parallel Coordinates Plot"; Chart 8 "Spectroscopy Ratios by Voxel" (Page 3 of 4)
+- Severity: Minor
+- Description: On Chart 5, the red rCBV label "0.79" (Perilesion T2-FLAIR zone) sits on the dashed "NAWM reference (1.00)" line. On Chart 6, at Cr, the "1.55" and "1.45" labels overlap each other on the parallel-coordinates series. On Chart 8, hollow black diamond markers for the Contralesional NAWM baseline sit on the column data labels, including 0.86 and 0.57 on Central lesion Cho/Cr and Cho/NAA, 2.40 and 3.10 on Solid enhancing component, 1.69 and 1.80 on Perilesion T2-FLAIR zone, and 0.85 / 0.63 / 0.07 on Contralesional NAWM. The values remain readable.
+
+Chart 7 callout boxes overflowing the plot and sitting on the NAWM CBV reference line
+
+- Name: Scatter callout box running outside the plot or sitting on a reference line
+- Location: Chart 7 "CBV vs. CBF by Region" (Page 3 of 4)
+- Severity: Minor
+- Description: The gray "Contralesional NAWM (2.40, 55)" callout (labeled Collateral / Contralesional NAWM) extends left of the scatter, running outside the plot area toward the CBF axis. The orange "Perilesion T2-FLAIR zone (1.90, 38)" callout sits on the vertical dashed "NAWM CBV ref = 2.40 mL/100 g" line. The callouts remain readable.

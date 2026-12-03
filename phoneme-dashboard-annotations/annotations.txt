@@ -1,0 +1,42 @@
+Source file: general-american-english-consonant-phonemes-dashboard.jpg
+Dashboard title: GENERAL AMERICAN ENGLISH CONSONANT PHONEMES: ARTICULATORY MATRIX & STATISTICAL DASHBOARD
+Page: single-page dashboard (one image)
+
+================================================================================
+DEFECT ANNOTATIONS
+================================================================================
+
+Data labels overlapping columns, stacked segments, series overlays, and mean/reference lines
+
+- Name: Data label overlapping a column, stacked segment, series line, or mean line
+- Location: Chart "frequency / count comparison" (middle row, far left, green/red grouped horizontal bars); chart "manner or place grouped columns" (middle row, second from left, green/red vertical pairs); chart "grouped columns with mean overlays" (middle row, third from left, red columns plus green/red dashed mean lines); chart "stacked green/red columns with blue mean line" (middle row, far right); chart "100% stacked composition bars" (lower row, far left); chart "ranked phoneme Pareto with cumulative overlay" (lower row, far right)
+- Severity: Minor
+- Description: On the middle-row grouped horizontal-bar chart, value labels sit on or immediately against the green and red bar ends, and both the dashed green and dashed red vertical mean/reference lines cut through several bars (including the longest red bar and the mid-length green/red pairs). On the adjacent grouped-column chart, numeric labels sit on the tops of the green and red columns, and the dashed red mean line and dashed green mean line run through the first two column groups. On the next grouped-column chart, labels sit on the red columns while the red and green dashed mean lines cross those columns; a yellow callout box also sits in the plot. On the stacked-column chart, interior labels sit inside the green and red stack segments, top-of-stack labels sit on the columns, and the dashed blue mean line cuts through four of the six stacks. On the 100% stacked horizontal-bar chart, percentage labels sit inside the green and red segments (including bars that are nearly all green or all red). On the Pareto ranking chart, end-of-bar labels sit on the green and red columns, the black cumulative-share curve crosses the columns, an orange 80% reference line and vertical marker cross the plot, a blue mean line crosses the shorter columns, and a yellow/white callout sits on the plot. The values remain readable where the JPEG resolution allows.
+
+Yellow annotation callouts overlapping the plot area
+
+- Name: Callout box overlapping a chart plot
+- Location: Chart "frequency / count comparison" (middle row, far left); chart "grouped columns with mean overlays" (middle row, third from left); chart "stacked green/red columns with blue mean line" (middle row, far right); chart "ranked phoneme Pareto with cumulative overlay" (lower row, far right)
+- Severity: Minor
+- Description: Yellow sticky-note callout boxes sit inside the plot areas rather than in a margin. On the horizontal-bar chart the callout occupies the empty lower-right of the plot next to the longest red bar. On the third middle-row column chart the callout sits above the red columns. On the stacked-column chart the callout sits in the upper-right of the plot above the shorter stacks. On the Pareto chart a yellow-bordered note and a white text block sit on the upper-right of the plot, intersecting the cumulative curve and the orange 80% reference line.
+
+KPI tiles, panel titles, footnotes, and footer text truncated or too small to read
+
+- Name: Truncated or illegible chrome text (KPI tiles, panel titles, notes, footer)
+- Location: Header KPI tiles (top right, four colored cards); panel title bars across all twelve dashboard panels; notes panel (bottom-left text cards); source/footer strip (bottom of the dashboard)
+- Severity: Major
+- Description: The four header KPI tiles (blue, green, red, gold) contain multi-line metric text that is too small to read at the dashboard scale, so the headline counts cannot be used. Every panel title in the dark-blue header bars is similarly undersized, including the articulatory-matrix title beginning "1. CONSONANT IPA ARTICULATORY MATRIX" and the contrast-map title to its right. The bottom-left notes panel shows three stacked cards of body text that collapse into unreadable lines (including a red-highlighted line in the first card). The dark footer strip of source/methodology cells is also too small, and the rightmost gold cell is clipped against the dashboard edge.
+
+Articulatory matrix and contrast-map labels colliding with cell fills, arrows, and pair boxes
+
+- Name: Matrix and pair-map labels overlapping cells or connectors, with red boxes running through neighboring cells
+- Location: Panel "1. Consonant IPA Articulatory Matrix (voiced vs voiceless)" (top left); panel "voiced–voiceless phoneme pair map" (top right)
+- Severity: Minor
+- Description: In the place-by-manner matrix, IPA symbols and supporting labels sit inside the green (voiceless) and red (voiced) cells, including paired cells in the stop and fricative rows, so the glyph and the cell fill occupy the same space. Empty place/manner intersections are blank, but occupied cells are tight enough that the symbol, secondary caption, and cell border compete. In several rows a red phoneme box also runs through the neighboring cell instead of staying inside its own intersection (including voiced boxes that bleed across the adjacent empty or paired cell in the nasal/approximant and lower manner rows). In the pair map, green and red phoneme boxes are linked by horizontal arrows; pair labels sit on those arrows (including the yellow connector highlights), so the pair caption overlaps the connector rather than sitting clear of it.
+
+Bottom tables with cramped, low-contrast cell text
+
+- Name: Table cell text cramped or colliding with fills
+- Location: Dual comparison tables (bottom center); ranked phoneme data table (bottom right)
+- Severity: Minor
+- Description: The bottom-center pair of tables uses green and red cell fills with dense numeric/IPA content; several filled cells are tight against their borders, and the header row is dark navy with white type that is too small to resolve. The bottom-right table (columns including IPA, a feature flag, and several rate/share fields) has the same cramped type; header labels such as the IPA and rate columns sit flush in the header band. The values remain structurally present but are not practically readable at this dashboard scale.
